@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecofusion Builders Solar | Solar Energy & Construction South Africa</title>
+<meta name="description" content="South Africa's trusted solar energy, air conditioning, building maintenance, bathroom renovations and construction specialists. Serving residential and commercial clients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green-50:#f0fdf4;--green-100:#dcfce7;--green-400:#4ade80;--green-500:#22c55e;--green-600:#16a34a;--green-700:#15803d;
+  --blue-50:#eff6ff;--blue-100:#dbeafe;--blue-400:#60a5fa;--blue-500:#3b82f6;--blue-600:#2563eb;--blue-700:#1d4ed8;
+  --navy:#0f172a;--navy-800:#1e293b;--navy-700:#334155;--slate-500:#64748b;--slate-400:#94a3b8;--slate-200:#e2e8f0;--slate-100:#f1f5f9;
+  --white:#ffffff;
+  --grad-hero:linear-gradient(135deg,#0f172a 0%,#0c2340 40%,#0f3d2e 100%);
+  --grad-green:linear-gradient(135deg,var(--green-500),var(--green-600));
+  --grad-blue:linear-gradient(135deg,var(--blue-500),var(--blue-600));
+  --grad-gb:linear-gradient(135deg,var(--green-600),var(--blue-600));
+  --shadow-sm:0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.06);
+  --shadow-md:0 4px 16px rgba(0,0,0,.1),0 2px 8px rgba(0,0,0,.06);
+  --shadow-lg:0 20px 48px rgba(0,0,0,.15),0 8px 24px rgba(0,0,0,.1);
+  --shadow-green:0 8px 32px rgba(22,163,74,.3);
+  --shadow-blue:0 8px 32px rgba(37,99,235,.3);
+  --r-sm:8px;--r-md:12px;--r-lg:20px;--r-xl:28px;--r-full:9999px;
+  --ease-out:cubic-bezier(0.16,1,0.3,1);
+  --t300:all .3s var(--ease-out);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Inter',sans-serif;background:var(--white);color:var(--navy);overflow-x:hidden;line-height:1.6}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;border:none;background:none;font-family:inherit}
+ul{list-style:none}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--slate-100)}
+::-webkit-scrollbar-thumb{background:var(--green-500);border-radius:3px}
+
+/* ── NAV ── */
+#nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 5%;transition:var(--t300)}
+#nav.scrolled{background:rgba(15,23,42,.95);backdrop-filter:blur(16px);box-shadow:0 2px 20px rgba(0,0,0,.3)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav-logo{display:flex;align-items:center;gap:10px}
+.nav-logo-icon{width:40px;height:40px;background:var(--grad-gb);border-radius:10px;display:flex;align-items:center;justify-content:center}
+.nav-logo-text{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.1rem;color:var(--white);line-height:1.1}
+.nav-logo-text span{color:var(--green-400);display:block;font-size:.7rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:2rem}
+.nav-links a{color:rgba(255,255,255,.8);font-size:.9rem;font-weight:500;transition:var(--t300);position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--green-400);border-radius:1px;transition:width .3s var(--ease-out)}
+.nav-links a:hover{color:var(--white)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{background:var(--grad-green);color:var(--white)!important;padding:.5rem 1.25rem;border-radius:var(--r-full);font-weight:600!important;box-shadow:var(--shadow-green)}
+.nav-cta::after{display:none!important}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 12px 32px rgba(22,163,74,.4)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.hamburger span{width:24px;height:2px;background:white;border-radius:2px;transition:var(--t300)}
+.mobile-menu{display:none;position:fixed;top:72px;left:0;right:0;background:rgba(15,23,42,.98);backdrop-filter:blur(20px);padding:1.5rem 5%;flex-direction:column;gap:1rem;z-index:999}
+.mobile-menu a{color:rgba(255,255,255,.85);font-size:1rem;font-weight:500;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.mobile-menu.open{display:flex}
+
+/* ── HERO ── */
+#hero{position:relative;min-height:100vh;background:var(--grad-hero);display:flex;align-items:center;overflow:hidden;padding:0 5%}
+.hero-svg-bg{position:absolute;inset:0;pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:680px;padding-top:80px}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(34,197,94,.15);border:1px solid rgba(34,197,94,.3);border-radius:var(--r-full);padding:.35rem 1rem;margin-bottom:1.5rem}
+.hero-badge-dot{width:8px;height:8px;background:var(--green-400);border-radius:50%;animation:pulse 2s infinite}
+.hero-badge span{color:var(--green-400);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.hero-h1{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(2.2rem,5vw,3.8rem);font-weight:800;color:var(--white);line-height:1.1;margin-bottom:1.25rem}
+.hero-h1 em{font-style:normal;background:linear-gradient(90deg,var(--green-400),var(--blue-400));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{font-size:1.05rem;color:rgba(255,255,255,.7);max-width:540px;margin-bottom:2rem;line-height:1.7}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{background:var(--grad-green);color:var(--white);padding:.85rem 2rem;border-radius:var(--r-full);font-weight:700;font-size:.95rem;box-shadow:var(--shadow-green);transition:var(--t300);display:inline-flex;align-items:center;gap:.5rem}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(22,163,74,.45)}
+.btn-secondary{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:var(--white);padding:.85rem 2rem;border-radius:var(--r-full);font-weight:600;font-size:.95rem;transition:var(--t300);display:inline-flex;align-items:center;gap:.5rem;backdrop-filter:blur(8px)}
+.btn-secondary:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2.5rem;margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid rgba(255,255,255,.1)}
+.hero-stat h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:2rem;font-weight:800;background:linear-gradient(90deg,var(--green-400),var(--blue-400));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-stat p{color:rgba(255,255,255,.6);font-size:.82rem;font-weight:500;margin-top:.15rem}
+.hero-visual{position:absolute;right:5%;top:50%;transform:translateY(-50%);width:45%;max-width:560px;pointer-events:none;display:flex;align-items:center;justify-content:center}
+@media(max-width:900px){.hero-visual{display:none}.hero-content{max-width:100%}}
+
+/* ── SECTION BASE ── */
+section{padding:5rem 5%}
+.section-tag{display:inline-block;background:var(--green-50);color:var(--green-700);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.35rem .9rem;border-radius:var(--r-full);border:1px solid var(--green-100);margin-bottom:1rem}
+.section-tag.blue{background:var(--blue-50);color:var(--blue-700);border-color:var(--blue-100)}
+.section-h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:800;line-height:1.15;color:var(--navy);margin-bottom:1rem}
+.section-h2 span{background:var(--grad-gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.section-sub{color:var(--slate-500);font-size:1rem;max-width:560px;line-height:1.7}
+.section-header{margin-bottom:3rem}
+
+/* ── SERVICES ── */
+#services{background:var(--slate-100)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.service-card{background:var(--white);border-radius:var(--r-lg);padding:2rem;border:1px solid var(--slate-200);transition:var(--t300);position:relative;overflow:hidden;cursor:default}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad-gb);opacity:0;transition:opacity .3s}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:transparent}
+.service-card:hover::before{opacity:1}
+.service-icon-wrap{width:60px;height:60px;border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem}
+.service-icon-wrap.green{background:var(--green-50)}
+.service-icon-wrap.blue{background:var(--blue-50)}
+.service-card h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:.6rem}
+.service-card p{color:var(--slate-500);font-size:.9rem;line-height:1.65}
+.service-card .learn-more{display:inline-flex;align-items:center;gap:.35rem;color:var(--green-600);font-size:.85rem;font-weight:600;margin-top:1rem;transition:var(--t300)}
+.service-card:hover .learn-more{gap:.6rem}
+
+/* ── ABOUT ── */
+#about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.about-img-wrap{position:relative}
+.about-img-box{border-radius:var(--r-xl);overflow:hidden;background:var(--grad-hero);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+.about-badge-float{position:absolute;bottom:-1rem;right:-1rem;background:var(--white);border-radius:var(--r-md);padding:1rem 1.25rem;box-shadow:var(--shadow-lg);border:1px solid var(--slate-200)}
+.about-badge-float h4{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.5rem;font-weight:800;color:var(--green-600)}
+.about-badge-float p{color:var(--slate-500);font-size:.8rem}
+.about-list{display:flex;flex-direction:column;gap:.75rem;margin-top:1.5rem}
+.about-list li{display:flex;align-items:flex-start;gap:.75rem;color:var(--slate-500);font-size:.92rem}
+.about-list li svg{flex-shrink:0;margin-top:2px}
+@media(max-width:800px){.about-grid{grid-template-columns:1fr}.about-img-wrap{order:-1}}
+
+/* ── WHY US ── */
+#why{background:var(--grad-hero);color:var(--white);position:relative;overflow:hidden}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.why-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);padding:1.75rem;transition:var(--t300);backdrop-filter:blur(4px)}
+.why-card:hover{background:rgba(255,255,255,.1);transform:translateY(-4px)}
+.why-icon{width:48px;height:48px;border-radius:var(--r-md);background:rgba(34,197,94,.15);display:flex;align-items:center;justify-content:center;margin-bottom:1.1rem}
+.why-card h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:.5rem}
+.why-card p{color:rgba(255,255,255,.65);font-size:.875rem;line-height:1.6}
+
+/* ── TESTIMONIALS ── */
+#testimonials{background:var(--slate-100)}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.5rem}
+.testi-card{background:var(--white);border-radius:var(--r-lg);padding:1.75rem;border:1px solid var(--slate-200);transition:var(--t300)}
+.testi-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.stars{display:flex;gap:3px;margin-bottom:1rem}
+.testi-text{color:var(--slate-500);font-size:.9rem;line-height:1.7;font-style:italic;margin-bottom:1.25rem}
+.testi-author{display:flex;align-items:center;gap:.75rem}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--grad-gb);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:.9rem}
+.testi-author h4{font-weight:700;font-size:.9rem;color:var(--navy)}
+.testi-author p{color:var(--slate-400);font-size:.78rem}
+
+/* ── CONTACT ── */
+#contact{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:1.5rem}
+.contact-item{display:flex;align-items:flex-start;gap:1rem}
+.contact-item-icon{width:48px;height:48px;border-radius:var(--r-md);flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.contact-item-icon.green{background:var(--green-50)}
+.contact-item-icon.blue{background:var(--blue-50)}
+.contact-item h4{font-weight:700;font-size:.95rem;color:var(--navy);margin-bottom:.25rem}
+.contact-item p{color:var(--slate-500);font-size:.87rem}
+.contact-item a{color:var(--green-600);font-weight:600}
+.contact-wa-btn{display:inline-flex;align-items:center;gap:.75rem;background:#25D366;color:white;padding:.85rem 1.75rem;border-radius:var(--r-full);font-weight:700;font-size:.95rem;transition:var(--t300);margin-top:.5rem;box-shadow:0 8px 24px rgba(37,211,102,.35)}
+.contact-wa-btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(37,211,102,.45)}
+
+/* ── FORM ── */
+.crm-form{background:var(--white);border-radius:var(--r-xl);padding:2.5rem;border:1px solid var(--slate-200);box-shadow:var(--shadow-md)}
+.crm-form h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.3rem;color:var(--navy);margin-bottom:.4rem}
+.crm-form p{color:var(--slate-500);font-size:.875rem;margin-bottom:1.5rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-group{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1rem}
+.form-group label{font-size:.82rem;font-weight:600;color:var(--navy-700)}
+.form-group input,.form-group select,.form-group textarea{border:1.5px solid var(--slate-200);border-radius:var(--r-md);padding:.7rem 1rem;font-size:.9rem;font-family:inherit;color:var(--navy);outline:none;transition:border-color .25s,box-shadow .25s;background:var(--white)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--green-500);box-shadow:0 0 0 3px rgba(34,197,94,.15)}
+.form-group textarea{resize:vertical;min-height:90px}
+.form-submit{width:100%;background:var(--grad-green);color:white;padding:.9rem;border-radius:var(--r-full);font-weight:700;font-size:.95rem;transition:var(--t300);box-shadow:var(--shadow-green);margin-top:.5rem}
+.form-submit:hover{transform:translateY(-1px);box-shadow:0 12px 32px rgba(22,163,74,.4)}
+.form-success{display:none;text-align:center;padding:2rem;color:var(--green-700)}
+.form-success svg{margin:0 auto 1rem}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}}
+
+/* ── CRM ADMIN ── */
+#crm-admin{display:none;position:fixed;inset:0;z-index:2000;background:rgba(15,23,42,.95);backdrop-filter:blur(12px);overflow-y:auto}
+.crm-panel{max-width:1100px;margin:2rem auto;background:var(--white);border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--shadow-lg)}
+.crm-header{background:var(--grad-hero);padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center}
+.crm-header h2{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.3rem;color:white}
+.crm-header p{color:rgba(255,255,255,.6);font-size:.8rem}
+.crm-close{color:white;font-size:1.5rem;opacity:.7;transition:opacity .2s;line-height:1}
+.crm-close:hover{opacity:1}
+.crm-body{padding:2rem}
+.crm-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:2rem}
+.crm-stat{background:var(--slate-100);border-radius:var(--r-md);padding:1.25rem;text-align:center}
+.crm-stat h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.8rem;font-weight:800;background:var(--grad-gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.crm-stat p{color:var(--slate-500);font-size:.78rem;margin-top:.15rem}
+.crm-table-wrap{overflow-x:auto;border-radius:var(--r-md);border:1px solid var(--slate-200)}
+.crm-table{width:100%;border-collapse:collapse;font-size:.85rem}
+.crm-table th{background:var(--slate-100);padding:.8rem 1rem;text-align:left;font-weight:700;color:var(--navy-700);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.crm-table td{padding:.85rem 1rem;border-top:1px solid var(--slate-200);color:var(--slate-500);vertical-align:top}
+.crm-table tr:hover td{background:var(--slate-50)}
+.crm-table .name-cell{font-weight:600;color:var(--navy)}
+.status-badge{display:inline-block;padding:.2rem .65rem;border-radius:var(--r-full);font-size:.72rem;font-weight:700;text-transform:uppercase}
+.status-new{background:var(--blue-50);color:var(--blue-700)}
+.status-contacted{background:var(--green-50);color:var(--green-700)}
+.status-closed{background:var(--slate-100);color:var(--slate-500)}
+.crm-actions{display:flex;gap:.5rem;margin-top:1.5rem}
+.btn-sm{padding:.5rem 1rem;border-radius:var(--r-full);font-size:.8rem;font-weight:700;transition:var(--t300);cursor:pointer}
+.btn-danger{background:#fee2e2;color:#b91c1c;border:none}
+.btn-danger:hover{background:#fecaca}
+.btn-export{background:var(--green-50);color:var(--green-700);border:none}
+.btn-export:hover{background:var(--green-100)}
+.status-select{font-size:.75rem;padding:.2rem .5rem;border:1px solid var(--slate-200);border-radius:.35rem;background:white;cursor:pointer;color:var(--navy)}
+
+/* ── LOGIN MODAL ── */
+#login-modal{display:none;position:fixed;inset:0;z-index:3000;background:rgba(15,23,42,.9);backdrop-filter:blur(8px);align-items:center;justify-content:center}
+#login-modal.show{display:flex}
+.login-box{background:white;border-radius:var(--r-xl);padding:2.5rem;width:360px;text-align:center;box-shadow:var(--shadow-lg)}
+.login-box h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.25rem;color:var(--navy);margin-bottom:.4rem}
+.login-box p{color:var(--slate-500);font-size:.85rem;margin-bottom:1.5rem}
+.login-box input{width:100%;border:1.5px solid var(--slate-200);border-radius:var(--r-md);padding:.75rem 1rem;font-size:.9rem;font-family:inherit;outline:none;margin-bottom:.75rem;transition:border-color .25s}
+.login-box input:focus{border-color:var(--green-500)}
+.login-box button{width:100%;background:var(--grad-green);color:white;padding:.8rem;border-radius:var(--r-full);font-weight:700;transition:var(--t300)}
+.login-box button:hover{transform:translateY(-1px)}
+.login-err{color:#b91c1c;font-size:.82rem;margin-bottom:.75rem;display:none}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);color:rgba(255,255,255,.7);padding:3.5rem 5% 2rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.5rem}
+.footer-brand h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.1rem;color:white;margin-bottom:.5rem}
+.footer-brand p{font-size:.85rem;line-height:1.7;max-width:280px}
+.footer-col h4{font-weight:700;font-size:.85rem;color:white;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem}
+.footer-col li{margin-bottom:.5rem}
+.footer-col a{font-size:.85rem;transition:color .2s}
+.footer-col a:hover{color:var(--green-400)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+.footer-bottom a{color:rgba(255,255,255,.4);font-size:.75rem}
+.footer-bottom a:hover{color:var(--green-400)}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+@media(max-width:500px){.footer-grid{grid-template-columns:1fr}}
+
+/* ── WHATSAPP FLOAT ── */
+#wa-float{position:fixed;bottom:2rem;right:2rem;z-index:500;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(37,211,102,.4);transition:var(--t300);cursor:pointer;text-decoration:none}
+#wa-float:hover{transform:scale(1.12) translateY(-2px);box-shadow:0 16px 48px rgba(37,211,102,.5)}
+#wa-float::before{content:'Chat with us!';position:absolute;right:70px;background:var(--navy);color:white;padding:.4rem .9rem;border-radius:var(--r-full);font-size:.8rem;font-weight:600;white-space:nowrap;opacity:0;transform:translateX(10px);transition:var(--t300);pointer-events:none}
+#wa-float:hover::before{opacity:1;transform:translateX(0)}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out)}
+.reveal.visible{opacity:1;transform:none}
+.reveal-left{opacity:0;transform:translateX(-32px);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out)}
+.reveal-left.visible{opacity:1;transform:none}
+.reveal-right{opacity:0;transform:translateX(32px);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out)}
+.reveal-right.visible{opacity:1;transform:none}
+.delay-1{transition-delay:.1s}.delay-2{transition-delay:.2s}.delay-3{transition-delay:.3s}.delay-4{transition-delay:.4s}.delay-5{transition-delay:.5s}
+
+/* ── ANIMATIONS ── */
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.7;transform:scale(1.2)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes spin-slow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes spin-rev{from{transform:rotate(0deg)}to{transform:rotate(-360deg)}}
+@keyframes dash{to{stroke-dashoffset:0}}
+@keyframes particle-rise{0%{opacity:0;transform:translateY(0) scale(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-80px) scale(.5)}}
+@keyframes beam-pulse{0%,100%{opacity:.08}50%{opacity:.18}}
+@keyframes ray-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
+/* ── RESPONSIVE ── */
+@media(max-width:600px){
+  section{padding:3.5rem 5%}
+  .hero-stats{gap:1.5rem;flex-wrap:wrap}
+  .hero-stat h3{font-size:1.6rem}
+  .crm-stats{grid-template-columns:1fr 1fr}
+  .form-row{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+}
+
+/* ── PROCESS SECTION ── */
+#process{background:var(--white)}
+.process-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;position:relative}
+.process-step{text-align:center;padding:1.75rem 1.25rem;position:relative}
+.step-num{width:52px;height:52px;border-radius:50%;background:var(--grad-gb);color:white;font-family:'Plus Jakarta Sans',sans-serif;font-size:1.2rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem}
+.process-step h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1rem;color:var(--navy);margin-bottom:.5rem}
+.process-step p{color:var(--slate-500);font-size:.85rem;line-height:1.6}
+.process-connector{position:absolute;top:26px;left:calc(50% + 26px);width:calc(100% - 52px);height:2px;background:linear-gradient(90deg,var(--green-500),var(--blue-500));opacity:.3}
+
+/* CRM empty state */
+.crm-empty{text-align:center;padding:3rem;color:var(--slate-400)}
+</style>
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══ -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="4" fill="#fff"/>
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="#4ade80" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="nav-logo-text">
+        Ecofusion<br><span>Builders Solar</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#process">How It Works</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Get Free Quote</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#process" onclick="toggleMenu()">How It Works</a>
+  <a href="#testimonials" onclick="toggleMenu()">Reviews</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="#contact" onclick="toggleMenu()" style="color:var(--green-400);font-weight:700">Get Free Quote →</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <!-- Animated SVG Background -->
+  <svg class="hero-svg-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <!-- Energy beams -->
+    <line x1="720" y1="0" x2="200" y2="900" stroke="rgba(34,197,94,.06)" stroke-width="80" style="animation:beam-pulse 4s ease-in-out infinite"/>
+    <line x1="1100" y1="0" x2="600" y2="900" stroke="rgba(59,130,246,.05)" stroke-width="60" style="animation:beam-pulse 4s ease-in-out infinite .8s"/>
+    <line x1="400" y1="0" x2="900" y2="900" stroke="rgba(34,197,94,.04)" stroke-width="50" style="animation:beam-pulse 4s ease-in-out infinite 1.6s"/>
+    <!-- Grid lines -->
+    <g opacity=".04" stroke="rgba(255,255,255,1)" stroke-width=".5">
+      <line x1="0" y1="150" x2="1440" y2="150"/><line x1="0" y1="300" x2="1440" y2="300"/>
+      <line x1="0" y1="450" x2="1440" y2="450"/><line x1="0" y1="600" x2="1440" y2="600"/>
+      <line x1="0" y1="750" x2="1440" y2="750"/>
+      <line x1="200" y1="0" x2="200" y2="900"/><line x1="400" y1="0" x2="400" y2="900"/>
+      <line x1="600" y1="0" x2="600" y2="900"/><line x1="800" y1="0" x2="800" y2="900"/>
+      <line x1="1000" y1="0" x2="1000" y2="900"/><line x1="1200" y1="0" x2="1200" y2="900"/>
+    </g>
+    <!-- Particles -->
+    <circle cx="300" cy="700" r="3" fill="rgba(34,197,94,.6)" style="animation:particle-rise 3.5s ease-in-out infinite"/>
+    <circle cx="450" cy="800" r="2" fill="rgba(59,130,246,.6)" style="animation:particle-rise 3.5s ease-in-out infinite .7s"/>
+    <circle cx="180" cy="650" r="2.5" fill="rgba(34,197,94,.5)" style="animation:particle-rise 3.5s ease-in-out infinite 1.4s"/>
+    <circle cx="600" cy="750" r="2" fill="rgba(74,222,128,.7)" style="animation:particle-rise 3.5s ease-in-out infinite 2.1s"/>
+    <circle cx="500" cy="600" r="3" fill="rgba(96,165,250,.5)" style="animation:particle-rise 3.5s ease-in-out infinite .35s"/>
+    <circle cx="350" cy="820" r="2" fill="rgba(34,197,94,.5)" style="animation:particle-rise 3.5s ease-in-out infinite 1.05s"/>
+    <!-- Circuit paths -->
+    <path d="M50,400 H200 V250 H350 V200" stroke="rgba(34,197,94,.12)" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+    <path d="M100,600 H280 V520 H420" stroke="rgba(59,130,246,.1)" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+    <!-- Dots at circuit nodes -->
+    <circle cx="200" cy="400" r="3" fill="rgba(34,197,94,.3)"/>
+    <circle cx="350" cy="250" r="3" fill="rgba(34,197,94,.3)"/>
+    <circle cx="280" cy="600" r="3" fill="rgba(59,130,246,.3)"/>
+  </svg>
+
+  <!-- Hero Solar Visual (right side) -->
+  <div class="hero-visual">
+    <svg viewBox="0 0 480 480" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;filter:drop-shadow(0 0 60px rgba(34,197,94,.25))">
+      <!-- Outer rotating ring -->
+      <g style="transform-origin:240px 240px;animation:spin-slow 20s linear infinite">
+        <circle cx="240" cy="240" r="200" stroke="rgba(34,197,94,.15)" stroke-width="1" stroke-dasharray="6 8"/>
+      </g>
+      <!-- Inner ring -->
+      <g style="transform-origin:240px 240px;animation:spin-rev 14s linear infinite">
+        <circle cx="240" cy="240" r="155" stroke="rgba(59,130,246,.2)" stroke-width="1" stroke-dasharray="3 10"/>
+      </g>
+      <!-- Solar panel array -->
+      <g>
+        <!-- Panel frame -->
+        <rect x="120" y="160" width="240" height="160" rx="8" fill="rgba(15,23,42,.8)" stroke="rgba(34,197,94,.4)" stroke-width="1.5"/>
+        <!-- Cells top row -->
+        <rect x="130" y="170" width="50" height="60" rx="3" fill="rgba(59,130,246,.25)" stroke="rgba(59,130,246,.5)" stroke-width=".75"/>
+        <rect x="188" y="170" width="50" height="60" rx="3" fill="rgba(59,130,246,.25)" stroke="rgba(59,130,246,.5)" stroke-width=".75"/>
+        <rect x="246" y="170" width="50" height="60" rx="3" fill="rgba(59,130,246,.25)" stroke="rgba(59,130,246,.5)" stroke-width=".75"/>
+        <rect x="304" y="170" width="46" height="60" rx="3" fill="rgba(59,130,246,.25)" stroke="rgba(59,130,246,.5)" stroke-width=".75"/>
+        <!-- Cells bottom row -->
+        <rect x="130" y="238" width="50" height="72" rx="3" fill="rgba(59,130,246,.2)" stroke="rgba(59,130,246,.4)" stroke-width=".75"/>
+        <rect x="188" y="238" width="50" height="72" rx="3" fill="rgba(59,130,246,.2)" stroke="rgba(59,130,246,.4)" stroke-width=".75"/>
+        <rect x="246" y="238" width="50" height="72" rx="3" fill="rgba(59,130,246,.2)" stroke="rgba(59,130,246,.4)" stroke-width=".75"/>
+        <rect x="304" y="238" width="46" height="72" rx="3" fill="rgba(59,130,246,.2)" stroke="rgba(59,130,246,.4)" stroke-width=".75"/>
+        <!-- Sunlight lines on cells -->
+        <line x1="140" y1="178" x2="170" y2="222" stroke="rgba(74,222,128,.15)" stroke-width="3"/>
+        <line x1="198" y1="178" x2="228" y2="222" stroke="rgba(74,222,128,.15)" stroke-width="3"/>
+        <line x1="256" y1="178" x2="286" y2="222" stroke="rgba(74,222,128,.15)" stroke-width="3"/>
+      </g>
+      <!-- Sun -->
+      <g style="transform-origin:240px 80px;animation:float 4s ease-in-out infinite">
+        <circle cx="240" cy="80" r="32" fill="rgba(253,224,71,.9)" filter="url(#sun-blur)"/>
+        <!-- Sun rays -->
+        <g style="transform-origin:240px 80px;animation:ray-spin 8s linear infinite">
+          <line x1="240" y1="36" x2="240" y2="28" stroke="rgba(253,224,71,.8)" stroke-width="3" stroke-linecap="round"/>
+          <line x1="240" y1="132" x2="240" y2="124" stroke="rgba(253,224,71,.8)" stroke-width="3" stroke-linecap="round"/>
+          <line x1="196" y1="80" x2="188" y2="80" stroke="rgba(253,224,71,.8)" stroke-width="3" stroke-linecap="round"/>
+          <line x1="292" y1="80" x2="284" y2="80" stroke="rgba(253,224,71,.8)" stroke-width="3" stroke-linecap="round"/>
+          <line x1="209" y1="49" x2="203" y2="43" stroke="rgba(253,224,71,.6)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="277" y1="117" x2="271" y2="111" stroke="rgba(253,224,71,.6)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="271" y1="49" x2="277" y2="43" stroke="rgba(253,224,71,.6)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="203" y1="117" x2="209" y2="111" stroke="rgba(253,224,71,.6)" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+      </g>
+      <!-- Energy flow arrows from panel to battery -->
+      <path d="M240 320 L240 370" stroke="rgba(34,197,94,.7)" stroke-width="2" stroke-dasharray="5 5" stroke-dashoffset="100" style="animation:dash 1.5s linear infinite"/>
+      <!-- Battery icon -->
+      <rect x="205" y="370" width="70" height="44" rx="6" fill="rgba(15,23,42,.9)" stroke="rgba(34,197,94,.5)" stroke-width="1.5"/>
+      <rect x="225" y="365" width="30" height="7" rx="3" fill="rgba(34,197,94,.4)"/>
+      <!-- Battery fill -->
+      <rect x="210" y="375" width="50" height="34" rx="4" fill="rgba(34,197,94,.15)"/>
+      <rect x="210" y="375" width="38" height="34" rx="4" fill="rgba(34,197,94,.3)"/>
+      <text x="240" y="397" text-anchor="middle" fill="rgba(74,222,128,1)" font-size="10" font-weight="700" font-family="Inter">76%</text>
+      <!-- Lightning bolt on battery -->
+      <path d="M237 378 L231 390 L238 390 L234 402 L243 388 L236 388 Z" fill="rgba(253,224,71,.9)"/>
+      <!-- Glow dots -->
+      <circle cx="80" cy="240" r="6" fill="rgba(34,197,94,.4)" style="animation:pulse 2.5s infinite"/>
+      <circle cx="400" cy="240" r="6" fill="rgba(59,130,246,.4)" style="animation:pulse 2.5s infinite .6s"/>
+      <circle cx="240" cy="420" r="5" fill="rgba(34,197,94,.4)" style="animation:pulse 2.5s infinite 1.2s"/>
+      <defs>
+        <filter id="sun-blur" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="8" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+    </svg>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      <span>South Africa's Solar Specialists</span>
+    </div>
+    <h1 class="hero-h1">Power Your Future with <em>Clean Solar Energy</em></h1>
+    <p class="hero-sub">Ecofusion Builders Solar delivers comprehensive residential and commercial solar systems, AC installations, building maintenance, bathroom renovations and general construction — engineered for reliability, built for South Africa.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        Get Free Quote
+      </a>
+      <a href="https://wa.me/27730770304" target="_blank" class="btn-secondary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2c-5.514 0-9.999 4.486-9.999 10 0 1.762.463 3.418 1.276 4.856L2 22l5.344-1.252A9.96 9.96 0 0012 22c5.514 0 10-4.486 10-10s-4.486-10-10-10zm0 18.13a8.136 8.136 0 01-4.155-1.137l-.297-.177-3.169.742.757-3.082-.196-.316A8.116 8.116 0 013.87 12c0-4.484 3.648-8.13 8.13-8.13 4.483 0 8.13 3.646 8.13 8.13 0 4.484-3.647 8.13-8.13 8.13z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><h3>500+</h3><p>Projects Completed</p></div>
+      <div class="hero-stat"><h3>10+</h3><p>Years Experience</p></div>
+      <div class="hero-stat"><h3>98%</h3><p>Client Satisfaction</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section id="services">
+  <div class="section-header">
+    <span class="section-tag">What We Do</span>
+    <h2 class="section-h2 reveal">Comprehensive Solutions for <span>Every Project</span></h2>
+    <p class="section-sub reveal delay-1">From solar installations to full building renovations — we deliver excellence across every discipline with certified professionals and guaranteed workmanship.</p>
+  </div>
+  <div class="services-grid">
+
+    <div class="service-card reveal delay-1">
+      <div class="service-icon-wrap green">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="4" fill="#16a34a"/>
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="#22c55e" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Solar Energy Systems</h3>
+      <p>Complete residential and commercial solar installations — panels, inverters, batteries and grid-tie systems. Backup power and load-shedding solutions tailored for South African conditions.</p>
+      <span class="learn-more">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+    </div>
+
+    <div class="service-card reveal delay-2">
+      <div class="service-icon-wrap blue">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="3" width="18" height="10" rx="2" fill="#2563eb" opacity=".3"/>
+          <rect x="3" y="3" width="18" height="10" rx="2" stroke="#2563eb" stroke-width="1.5"/>
+          <path d="M8 13v4M16 13v4M5 17h14" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M12 7 Q14 9 12 11 Q10 9 12 7" fill="#2563eb"/>
+        </svg>
+      </div>
+      <h3>Air Conditioning Installation</h3>
+      <p>Supply, installation and maintenance of split units, ducted and VRV systems for homes and commercial spaces. Energy-efficient solutions for year-round comfort.</p>
+      <span class="learn-more">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+    </div>
+
+    <div class="service-card reveal delay-3">
+      <div class="service-icon-wrap green">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" fill="#16a34a" opacity=".2" stroke="#16a34a" stroke-width="1.5"/>
+          <path d="M9 22V12h6v10" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M14 6l-2-1-2 1" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Building Maintenance</h3>
+      <p>Comprehensive planned and reactive maintenance services for residential and commercial properties. Electrical, plumbing, roofing and structural maintenance by skilled tradespeople.</p>
+      <span class="learn-more">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+    </div>
+
+    <div class="service-card reveal delay-1">
+      <div class="service-icon-wrap blue">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="3" width="18" height="18" rx="2" fill="#2563eb" opacity=".15" stroke="#2563eb" stroke-width="1.5"/>
+          <path d="M7 8h2M7 12h2M7 16h2" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="16" cy="10" r="3" fill="#2563eb" opacity=".3" stroke="#2563eb" stroke-width="1.2"/>
+          <path d="M13 16h6" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Bathroom Renovations</h3>
+      <p>Full bathroom design and renovation — tiling, plumbing, fittings, waterproofing and finishes. Transform your bathroom into a modern, functional sanctuary.</p>
+      <span class="learn-more">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+    </div>
+
+    <div class="service-card reveal delay-2">
+      <div class="service-icon-wrap green">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <path d="M2 20h20" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M6 20V10M18 20V10" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M2 10h20" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M12 10V4M9 4h6" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round"/>
+          <rect x="9" y="14" width="6" height="6" rx="1" fill="#16a34a" opacity=".4"/>
+        </svg>
+      </div>
+      <h3>General Construction</h3>
+      <p>New builds, extensions, alterations and structural work for residential and commercial clients. Project management from foundations to finishing, delivered on time and budget.</p>
+      <span class="learn-more">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+    </div>
+
+    <div class="service-card reveal delay-3">
+      <div class="service-icon-wrap blue">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#2563eb" opacity=".2" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h3>Solar Backup Power</h3>
+      <p>Lithium battery storage systems and UPS solutions to keep your home or business running during load shedding. Monitoring apps, smart inverters and 24/7 support.</p>
+      <span class="learn-more">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-img-wrap reveal-left">
+      <div class="about-img-box">
+        <!-- SVG illustration of solar install scene -->
+        <svg viewBox="0 0 500 380" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;padding:2rem">
+          <!-- House outline -->
+          <path d="M100 220 L100 350 L400 350 L400 220 L250 100 Z" fill="rgba(30,41,59,.8)" stroke="rgba(34,197,94,.3)" stroke-width="2"/>
+          <!-- Roof solar panels -->
+          <rect x="160" y="148" width="70" height="45" rx="4" fill="rgba(37,99,235,.4)" stroke="rgba(96,165,250,.6)" stroke-width="1" transform="rotate(-27,195,170)"/>
+          <rect x="220" y="120" width="70" height="45" rx="4" fill="rgba(37,99,235,.4)" stroke="rgba(96,165,250,.6)" stroke-width="1" transform="rotate(-27,255,143)"/>
+          <rect x="280" y="148" width="65" height="45" rx="4" fill="rgba(37,99,235,.35)" stroke="rgba(96,165,250,.5)" stroke-width="1" transform="rotate(-27,312,170)"/>
+          <!-- Panel sheen lines -->
+          <line x1="168" y1="152" x2="152" y2="190" stroke="rgba(74,222,128,.15)" stroke-width="2.5" transform="rotate(-27,195,170)"/>
+          <line x1="185" y1="152" x2="169" y2="190" stroke="rgba(74,222,128,.12)" stroke-width="2.5" transform="rotate(-27,195,170)"/>
+          <!-- Sun -->
+          <circle cx="420" cy="70" r="30" fill="rgba(253,224,71,.8)"/>
+          <circle cx="420" cy="70" r="22" fill="rgba(253,224,71,1)"/>
+          <!-- Sun rays -->
+          <line x1="420" y1="28" x2="420" y2="20" stroke="rgba(253,224,71,.7)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="420" y1="120" x2="420" y2="112" stroke="rgba(253,224,71,.7)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="378" y1="70" x2="370" y2="70" stroke="rgba(253,224,71,.7)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="470" y1="70" x2="462" y2="70" stroke="rgba(253,224,71,.7)" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="390" y1="40" x2="384" y2="34" stroke="rgba(253,224,71,.5)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="450" y1="100" x2="456" y2="106" stroke="rgba(253,224,71,.5)" stroke-width="2" stroke-linecap="round"/>
+          <!-- Energy flow line -->
+          <path d="M340 160 C380 160 400 100 420 100" stroke="rgba(34,197,94,.5)" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+          <!-- Windows -->
+          <rect x="145" y="240" width="60" height="55" rx="4" fill="rgba(59,130,246,.2)" stroke="rgba(59,130,246,.4)" stroke-width="1.5"/>
+          <rect x="295" y="240" width="60" height="55" rx="4" fill="rgba(59,130,246,.2)" stroke="rgba(59,130,246,.4)" stroke-width="1.5"/>
+          <!-- Door -->
+          <rect x="220" y="280" width="60" height="70" rx="4" fill="rgba(30,41,59,.5)" stroke="rgba(34,197,94,.3)" stroke-width="1.5"/>
+          <circle cx="272" cy="317" r="4" fill="rgba(34,197,94,.6)"/>
+          <!-- Checklist badge -->
+          <rect x="30" y="270" width="90" height="70" rx="8" fill="rgba(22,163,74,.9)"/>
+          <text x="75" y="292" text-anchor="middle" fill="white" font-size="9" font-weight="700" font-family="Inter">CERTIFIED</text>
+          <text x="75" y="306" text-anchor="middle" fill="rgba(255,255,255,.8)" font-size="8" font-family="Inter">✓ SESSA</text>
+          <text x="75" y="319" text-anchor="middle" fill="rgba(255,255,255,.8)" font-size="8" font-family="Inter">✓ CIDB</text>
+          <text x="75" y="332" text-anchor="middle" fill="rgba(255,255,255,.8)" font-size="8" font-family="Inter">✓ Registered</text>
+        </svg>
+      </div>
+      <div class="about-badge-float">
+        <h4>10+ Years</h4>
+        <p>Building South Africa's energy future</p>
+      </div>
+    </div>
+
+    <div class="reveal-right">
+      <span class="section-tag">Who We Are</span>
+      <h2 class="section-h2">Trusted Energy & <span>Construction Experts</span></h2>
+      <p style="color:var(--slate-500);font-size:.95rem;line-height:1.75;margin-bottom:1.25rem">Ecofusion Builders Solar is a South African company born from a passion for sustainable living and quality craftsmanship. We combine deep technical expertise with a genuine commitment to customer satisfaction — delivering projects that stand the test of time.</p>
+      <p style="color:var(--slate-500);font-size:.95rem;line-height:1.75;margin-bottom:1.5rem">Our mission is simple: deliver reliable, cost-effective and sustainable energy solutions while upholding the highest standards of workmanship, professionalism and customer service across every project we undertake.</p>
+      <ul class="about-list">
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#dcfce7"/><path d="M8 12l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Supply, installation and maintenance of solar systems
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#dcfce7"/><path d="M8 12l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Residential and commercial backup power solutions
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#dcfce7"/><path d="M8 12l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Certified and registered contractors — quality guaranteed
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#dcfce7"/><path d="M8 12l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Transparent pricing with free, no-obligation quotes
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#dcfce7"/><path d="M8 12l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          After-sales support and maintenance contracts available
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY US ══ -->
+<section id="why">
+  <!-- Animated SVG background -->
+  <svg style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.4" viewBox="0 0 1440 500" preserveAspectRatio="xMidYMid slice">
+    <circle cx="200" cy="250" r="180" fill="none" stroke="rgba(34,197,94,.12)" stroke-width="1" style="animation:pulse 5s infinite"/>
+    <circle cx="1240" cy="250" r="200" fill="none" stroke="rgba(59,130,246,.1)" stroke-width="1" style="animation:pulse 5s infinite 1s"/>
+    <circle cx="720" cy="100" r="120" fill="none" stroke="rgba(34,197,94,.08)" stroke-width="1" style="animation:pulse 5s infinite 2s"/>
+  </svg>
+  <div style="position:relative">
+    <div class="section-header" style="text-align:center;margin-left:auto;margin-right:auto">
+      <span class="section-tag" style="background:rgba(34,197,94,.15);border-color:rgba(34,197,94,.3);color:var(--green-400)">Why Ecofusion</span>
+      <h2 class="section-h2 reveal" style="color:white">The Ecofusion <span>Difference</span></h2>
+      <p class="section-sub reveal delay-1" style="color:rgba(255,255,255,.65);margin:0 auto">What sets us apart from ordinary contractors — our commitment to excellence runs through every wire, every panel and every brick we lay.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal delay-1">
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Certified Professionals</h3>
+        <p>All our technicians are certified, trained and compliant. We operate within South African electrical and building regulations.</p>
+      </div>
+      <div class="why-card reveal delay-2">
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Workmanship Guarantee</h3>
+        <p>We stand behind every installation with comprehensive workmanship guarantees and manufacturer warranties on all equipment.</p>
+      </div>
+      <div class="why-card reveal delay-3">
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#4ade80" stroke-width="1.8"/><polyline points="12,6 12,12 16,14" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h3>On-Time Delivery</h3>
+        <p>Strict project timelines with regular progress updates. We respect your time and deliver on our promises — every time.</p>
+      </div>
+      <div class="why-card reveal delay-4">
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" fill="#4ade80" opacity=".25"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" stroke="#4ade80" stroke-width=".5"/><text x="12" y="16" text-anchor="middle" fill="#4ade80" font-size="9" font-weight="700" font-family="Inter">R</text></svg>
+        </div>
+        <h3>Cost-Effective Solutions</h3>
+        <p>Competitive pricing without compromising quality. We help you achieve maximum return on your energy investment.</p>
+      </div>
+      <div class="why-card reveal delay-5">
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Dedicated Support</h3>
+        <p>Our team is available post-installation for maintenance, troubleshooting and upgrades. You're never on your own.</p>
+      </div>
+      <div class="why-card reveal delay-1">
+        <div class="why-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke="#4ade80" stroke-width="1.8"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" stroke="#4ade80" stroke-width="1.8"/></svg>
+        </div>
+        <h3>Eco-Friendly Approach</h3>
+        <p>We're committed to reducing South Africa's carbon footprint — every solar system we install contributes to a cleaner future.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section id="process">
+  <div class="section-header" style="text-align:center">
+    <span class="section-tag">How It Works</span>
+    <h2 class="section-h2 reveal">From Quote to <span>Power-On</span></h2>
+    <p class="section-sub reveal delay-1" style="margin:0 auto">Our streamlined process makes going solar — or completing any renovation — simple, transparent and stress-free.</p>
+  </div>
+  <!-- Scroll SVG connector -->
+  <svg viewBox="0 0 1200 60" fill="none" style="width:100%;margin-bottom:.5rem;display:block" preserveAspectRatio="none">
+    <path d="M100 30 Q300 10 600 30 Q900 50 1100 30" stroke="url(#proc-grad)" stroke-width="2" stroke-dasharray="8 6" fill="none" class="reveal" style="stroke-dashoffset:600;animation:dash 2s linear forwards .5s"/>
+    <defs><linearGradient id="proc-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#22c55e"/><stop offset="100%" stop-color="#2563eb"/></linearGradient></defs>
+  </svg>
+  <div class="process-steps">
+    <div class="process-step reveal delay-1">
+      <div class="step-num">1</div>
+      <h3>Free Consultation</h3>
+      <p>Contact us via WhatsApp, email or our form. We'll schedule a free on-site assessment at your convenience.</p>
+    </div>
+    <div class="process-step reveal delay-2">
+      <div class="step-num">2</div>
+      <h3>Site Assessment</h3>
+      <p>Our certified engineers evaluate your property, energy needs and structural requirements to design the optimal solution.</p>
+    </div>
+    <div class="process-step reveal delay-3">
+      <div class="step-num">3</div>
+      <h3>Custom Quote</h3>
+      <p>We provide a detailed, transparent quotation — no hidden costs. Equipment specs, timelines and payment terms clearly outlined.</p>
+    </div>
+    <div class="process-step reveal delay-4">
+      <div class="step-num">4</div>
+      <h3>Professional Install</h3>
+      <p>Our certified team completes the installation to the highest standard, with minimal disruption to your home or business.</p>
+    </div>
+    <div class="process-step reveal delay-5">
+      <div class="step-num">5</div>
+      <h3>Handover & Support</h3>
+      <p>Full commissioning, system walkthrough and ongoing support. We're available whenever you need us after installation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section id="testimonials">
+  <div class="section-header" style="text-align:center">
+    <span class="section-tag">Client Reviews</span>
+    <h2 class="section-h2 reveal">What Our Clients <span>Say</span></h2>
+    <p class="section-sub reveal delay-1" style="margin:0 auto">Real feedback from homeowners and businesses who've experienced the Ecofusion difference.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal delay-1">
+      <div class="stars">
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="testi-text">"Ecofusion installed our 10kW solar system last year. Load shedding is now a non-issue for our household. The team was professional, clean and finished ahead of schedule. Highly recommend!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">TN</div>
+        <div><h4>Thabo Nkosi</h4><p>Homeowner · Johannesburg</p></div>
+      </div>
+    </div>
+    <div class="testi-card reveal delay-2">
+      <div class="stars">
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="testi-text">"We had our offices renovated and solar installed simultaneously by Ecofusion. Incredible work ethic and attention to detail. Our electricity bill dropped by 80%. Worth every cent."</p>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:var(--grad-blue)">SM</div>
+        <div><h4>Sarah Mostert</h4><p>Business Owner · Pretoria</p></div>
+      </div>
+    </div>
+    <div class="testi-card reveal delay-3">
+      <div class="stars">
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+        <svg width="16" height="16" fill="#f59e0b" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+      </div>
+      <p class="testi-text">"The bathroom renovation exceeded our expectations. Tiles, plumbing, waterproofing — everything was done perfectly. Communication was great throughout. Will definitely use them again."</p>
+      <div class="testi-author">
+        <div class="testi-avatar" style="background:linear-gradient(135deg,#0ea5e9,#16a34a)">LV</div>
+        <div><h4>Linda van der Berg</h4><p>Homeowner · Cape Town</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="section-header">
+    <span class="section-tag">Get In Touch</span>
+    <h2 class="section-h2 reveal">Ready to <span>Go Solar?</span></h2>
+    <p class="section-sub reveal delay-1">Get your free, no-obligation quote today. Our team responds within 24 hours.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal-left">
+      <div class="contact-item">
+        <div class="contact-item-icon green">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.82 12 19.79 19.79 0 011.77 3.4a2 2 0 012-1.74h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.91 9.91A16 16 0 0016 18l1.61-1.61a2 2 0 012.11-.45 12.84 12.84 0 002.81.7 2 2 0 011.72 2.02z" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <h4>WhatsApp</h4>
+          <a href="https://wa.me/27730770304" target="_blank" class="contact-wa-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2c-5.514 0-9.999 4.486-9.999 10 0 1.762.463 3.418 1.276 4.856L2 22l5.344-1.252A9.96 9.96 0 0012 22c5.514 0 10-4.486 10-10s-4.486-10-10-10zm0 18.13a8.136 8.136 0 01-4.155-1.137l-.297-.177-3.169.742.757-3.082-.196-.316A8.116 8.116 0 013.87 12c0-4.484 3.648-8.13 8.13-8.13 4.483 0 8.13 3.646 8.13 8.13 0 4.484-3.647 8.13-8.13 8.13z"/></svg>
+            Chat on WhatsApp — 073 077 0304
+          </a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon blue">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="#2563eb" stroke-width="1.8"/><polyline points="22,6 12,13 2,6" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h4>Email Us</h4>
+          <p><a href="mailto:dlastoeprojects@gmail.com">dlastoeprojects@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon green">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z" stroke="#16a34a" stroke-width="1.8"/><circle cx="12" cy="10" r="3" stroke="#16a34a" stroke-width="1.8"/></svg>
+        </div>
+        <div>
+          <h4>Service Area</h4>
+          <p>Gauteng · Western Cape · KwaZulu-Natal and surrounding regions across South Africa</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon blue">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#2563eb" stroke-width="1.8"/><polyline points="12,6 12,12 16,14" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h4>Response Time</h4>
+          <p>We respond to all enquiries within 24 hours — same day for WhatsApp messages</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="crm-form reveal-right">
+      <h3>Request a Free Quote</h3>
+      <p>Fill in your details and we'll get back to you with a custom solution and pricing.</p>
+      <div id="form-success" class="form-success">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 style="color:var(--navy);font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;margin-bottom:.5rem">Quote Request Sent!</h3>
+        <p style="color:var(--slate-500);font-size:.9rem">We've received your enquiry and will contact you within 24 hours. For urgent matters, WhatsApp us on <strong>073 077 0304</strong>.</p>
+      </div>
+      <form id="lead-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp *</label>
+            <input type="tel" id="phone" placeholder="e.g. 073 077 0304" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="service">Service Required *</label>
+          <select id="service" required>
+            <option value="">Select a service...</option>
+            <option>Solar Energy System</option>
+            <option>Solar Backup Power</option>
+            <option>Air Conditioning Installation</option>
+            <option>Building Maintenance</option>
+            <option>Bathroom Renovation</option>
+            <option>General Construction</option>
+            <option>Multiple Services</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="property">Property Type</label>
+          <select id="property">
+            <option value="">Select property type...</option>
+            <option>Residential Home</option>
+            <option>Commercial Building</option>
+            <option>Office Space</option>
+            <option>Industrial Facility</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us About Your Project</label>
+          <textarea id="message" placeholder="Describe your project, current energy situation or renovation needs..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">
+          Send My Quote Request →
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.75rem">
+        <div style="width:36px;height:36px;background:var(--grad-gb);border-radius:8px;display:flex;align-items:center;justify-content:center">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" fill="#fff"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="#4ade80" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:white;font-size:1rem">Ecofusion Builders Solar</div>
+          <div style="font-size:.72rem;color:rgba(255,255,255,.4);letter-spacing:.06em;text-transform:uppercase">South Africa</div>
+        </div>
+      </div>
+      <h3 style="display:none">Ecofusion Builders Solar</h3>
+      <p>Delivering reliable, cost-effective and sustainable energy solutions across South Africa — with the highest standards of workmanship and customer care.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Solar Energy Systems</a></li>
+        <li><a href="#services">Solar Backup Power</a></li>
+        <li><a href="#services">Air Conditioning</a></li>
+        <li><a href="#services">Building Maintenance</a></li>
+        <li><a href="#services">Bathroom Renovations</a></li>
+        <li><a href="#services">General Construction</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#why">Why Ecofusion</a></li>
+        <li><a href="#process">How It Works</a></li>
+        <li><a href="#testimonials">Client Reviews</a></li>
+        <li><a href="#contact">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="https://wa.me/27730770304" target="_blank">WhatsApp: 073 077 0304</a></li>
+        <li><a href="mailto:dlastoeprojects@gmail.com">dlastoeprojects@gmail.com</a></li>
+        <li style="color:rgba(255,255,255,.4);font-size:.82rem;margin-top:.5rem">Gauteng · Western Cape<br>KwaZulu-Natal · South Africa</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Ecofusion Builders Solar. All rights reserved.</span>
+    <div style="display:flex;gap:1rem;align-items:center">
+      <a href="#" onclick="openAdminLogin();return false">Admin</a>
+      <span style="color:rgba(255,255,255,.15)">|</span>
+      <span style="color:rgba(255,255,255,.35)">Built with ♻️ clean energy principles</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ WHATSAPP FLOAT ══ -->
+<a id="wa-float" href="https://wa.me/27730770304?text=Hi%20Ecofusion%20Builders%20Solar%2C%20I%27d%20like%20to%20enquire%20about%20your%20services." target="_blank" aria-label="Chat on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2c-5.514 0-9.999 4.486-9.999 10 0 1.762.463 3.418 1.276 4.856L2 22l5.344-1.252A9.96 9.96 0 0012 22c5.514 0 10-4.486 10-10s-4.486-10-10-10zm0 18.13a8.136 8.136 0 01-4.155-1.137l-.297-.177-3.169.742.757-3.082-.196-.316A8.116 8.116 0 013.87 12c0-4.484 3.648-8.13 8.13-8.13 4.483 0 8.13 3.646 8.13 8.13 0 4.484-3.647 8.13-8.13 8.13z"/></svg>
+</a>
+
+<!-- ══ LOGIN MODAL ══ -->
+<div id="login-modal">
+  <div class="login-box">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" style="margin:0 auto 1rem"><rect width="24" height="24" rx="8" fill="#f0fdf4"/><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z" fill="#16a34a" opacity=".8"/></svg>
+    <h3>Admin Login</h3>
+    <p>Enter your password to access the CRM dashboard</p>
+    <div class="login-err" id="login-err">Incorrect password. Try again.</div>
+    <input type="password" id="admin-pw" placeholder="Password" onkeydown="if(event.key==='Enter')doLogin()">
+    <button onclick="doLogin()">Access Dashboard</button>
+    <button onclick="closeAdminLogin()" style="background:none;color:var(--slate-500);font-size:.85rem;margin-top:.75rem;width:100%">Cancel</button>
+  </div>
+</div>
+
+<!-- ══ CRM ADMIN PANEL ══ -->
+<div id="crm-admin">
+  <div class="crm-panel">
+    <div class="crm-header">
+      <div>
+        <h2>Ecofusion CRM Dashboard</h2>
+        <p>Lead management and enquiry tracker</p>
+      </div>
+      <button class="crm-close" onclick="closeCRM()">✕</button>
+    </div>
+    <div class="crm-body">
+      <div class="crm-stats" id="crm-stats"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;flex-wrap:wrap;gap:.75rem">
+        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-size:1rem;font-weight:700;color:var(--navy)">All Enquiries</h3>
+        <div class="crm-actions">
+          <button class="btn-sm btn-export" onclick="exportCSV()">⬇ Export CSV</button>
+          <button class="btn-sm btn-danger" onclick="clearLeads()">🗑 Clear All</button>
+        </div>
+      </div>
+      <div class="crm-table-wrap">
+        <table class="crm-table">
+          <thead>
+            <tr>
+              <th>#</th><th>Name</th><th>Phone</th><th>Email</th><th>Service</th><th>Property</th><th>Message</th><th>Date</th><th>Status</th><th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="crm-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── NAV ──
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('scrolled',window.scrollY>50);
+});
+function toggleMenu(){
+  document.getElementById('mobile-menu').classList.toggle('open');
+}
+
+// ── SCROLL REVEAL ──
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}
+  });
+},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>{
+  // stagger by delay class
+  observer.observe(el);
+});
+
+// ── LEAD FORM ──
+const LEADS_KEY='ecofusion_leads';
+function getLeads(){return JSON.parse(localStorage.getItem(LEADS_KEY)||'[]');}
+function saveLeads(l){localStorage.setItem(LEADS_KEY,JSON.stringify(l));}
+
+document.getElementById('lead-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  const lead={
+    id:Date.now(),
+    name:document.getElementById('name').value,
+    phone:document.getElementById('phone').value,
+    email:document.getElementById('email').value,
+    service:document.getElementById('service').value,
+    property:document.getElementById('property').value,
+    message:document.getElementById('message').value,
+    date:new Date().toLocaleDateString('en-ZA'),
+    status:'New'
+  };
+  const leads=getLeads();
+  leads.unshift(lead);
+  saveLeads(leads);
+  document.getElementById('lead-form').style.display='none';
+  document.getElementById('form-success').style.display='block';
+});
+
+// ── ADMIN LOGIN ──
+function openAdminLogin(){document.getElementById('login-modal').classList.add('show');setTimeout(()=>document.getElementById('admin-pw').focus(),100);}
+function closeAdminLogin(){document.getElementById('login-modal').classList.remove('show');document.getElementById('admin-pw').value='';document.getElementById('login-err').style.display='none';}
+function doLogin(){
+  if(document.getElementById('admin-pw').value==='eco2024'){
+    closeAdminLogin();
+    openCRM();
+  } else {
+    document.getElementById('login-err').style.display='block';
+    document.getElementById('admin-pw').value='';
+  }
+}
+
+// ── CRM PANEL ──
+function openCRM(){
+  document.getElementById('crm-admin').style.display='block';
+  document.body.style.overflow='hidden';
+  renderCRM();
+}
+function closeCRM(){
+  document.getElementById('crm-admin').style.display='none';
+  document.body.style.overflow='';
+}
+function renderCRM(){
+  const leads=getLeads();
+  const stats=document.getElementById('crm-stats');
+  const total=leads.length;
+  const newL=leads.filter(l=>l.status==='New').length;
+  const contacted=leads.filter(l=>l.status==='Contacted').length;
+  const closed=leads.filter(l=>l.status==='Closed').length;
+  stats.innerHTML=`
+    <div class="crm-stat"><h3>${total}</h3><p>Total Leads</p></div>
+    <div class="crm-stat"><h3>${newL}</h3><p>New</p></div>
+    <div class="crm-stat"><h3>${contacted}</h3><p>Contacted</p></div>
+    <div class="crm-stat"><h3>${closed}</h3><p>Closed</p></div>
+  `;
+  const tbody=document.getElementById('crm-tbody');
+  if(leads.length===0){
+    tbody.innerHTML='<tr><td colspan="10"><div class="crm-empty">No leads yet. Form submissions will appear here.</div></td></tr>';
+    return;
+  }
+  tbody.innerHTML=leads.map((l,i)=>`
+    <tr>
+      <td style="color:var(--slate-400);font-size:.78rem">${i+1}</td>
+      <td class="name-cell">${esc(l.name)}</td>
+      <td><a href="https://wa.me/${l.phone.replace(/\D/g,'')}" target="_blank" style="color:var(--green-600);font-weight:600">${esc(l.phone)}</a></td>
+      <td><a href="mailto:${esc(l.email)}" style="color:var(--blue-600)">${esc(l.email)}</a></td>
+      <td>${esc(l.service||'—')}</td>
+      <td>${esc(l.property||'—')}</td>
+      <td style="max-width:180px;font-size:.8rem">${esc(l.message||'—').substring(0,80)}${l.message&&l.message.length>80?'…':''}</td>
+      <td style="white-space:nowrap">${esc(l.date)}</td>
+      <td><span class="status-badge ${l.status==='New'?'status-new':l.status==='Contacted'?'status-contacted':'status-closed'}">${esc(l.status)}</span></td>
+      <td>
+        <select class="status-select" onchange="updateStatus(${l.id},this.value)">
+          <option ${l.status==='New'?'selected':''}>New</option>
+          <option ${l.status==='Contacted'?'selected':''}>Contacted</option>
+          <option ${l.status==='Closed'?'selected':''}>Closed</option>
+        </select>
+      </td>
+    </tr>
+  `).join('');
+}
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function updateStatus(id,status){
+  const leads=getLeads();
+  const l=leads.find(x=>x.id===id);
+  if(l){l.status=status;saveLeads(leads);renderCRM();}
+}
+function clearLeads(){
+  if(confirm('Delete all leads? This cannot be undone.')){saveLeads([]);renderCRM();}
+}
+function exportCSV(){
+  const leads=getLeads();
+  if(!leads.length){alert('No leads to export.');return;}
+  const header=['#','Name','Phone','Email','Service','Property','Message','Date','Status'];
+  const rows=leads.map((l,i)=>[i+1,l.name,l.phone,l.email,l.service,l.property,(l.message||'').replace(/,/g,';'),l.date,l.status].map(v=>`"${v}"`).join(','));
+  const csv=[header.join(','),...rows].join('\n');
+  const a=document.createElement('a');
+  a.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv);
+  a.download='ecofusion-leads-'+new Date().toISOString().slice(0,10)+'.csv';
+  a.click();
+}
+
+// Close login on backdrop click
+document.getElementById('login-modal').addEventListener('click',function(e){
+  if(e.target===this)closeAdminLogin();
+});
+// Close CRM on backdrop click
+document.getElementById('crm-admin').addEventListener('click',function(e){
+  if(e.target===this)closeCRM();
+});
+</script>
+</body>
+</html>
